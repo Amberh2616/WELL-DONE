@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npx shadcn@latest add button input card badge avatar dialog dropdown-menu tabs form toast skeleton separator label textarea select -y)",
+      "Bash(npx shadcn@latest add:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npx prisma init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx prisma generate:*)",
+      "Bash(findstr \"enum EmploymentType\" prisma/schema.prisma -A 10)",
+      "Bash(npm uninstall:*)",
+      "Bash(npx prisma migrate:*)",
+      "Bash(curl:*)",
+      "Bash(timeout:*)",
+      "Bash(git init:*)"
+    ]
+  }
+}
